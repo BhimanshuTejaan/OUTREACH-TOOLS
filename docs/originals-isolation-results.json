@@ -1,0 +1,21 @@
+{
+  "website_build": "PASS",
+  "originals_restored": true,
+  "paused_legacy_helpers_restored": 0,
+  "locked_originals": [
+    {
+      "Path": "C:\\Users\\Bhimanshu\\OneDrive\\Documents\\REEL SCRAPER TOOL",
+      "Reason": "Directory locked; runtime path audit also checks this original"
+    },
+    {
+      "Path": "C:\\Users\\Bhimanshu\\OneDrive\\Documents\\ChatGPT\\testing",
+      "Reason": "Directory locked; runtime path audit also checks this original"
+    }
+  ],
+  "windows_installer_build": "PASS",
+  "passed": true,
+  "hidden_originals": [
+    "C:\\Users\\Bhimanshu\\OneDrive\\Documents\\LOCAL REEL TRANSCRIBER",
+    "C:\\Users\\Bhimanshu\\OneDrive\\Documents\\PORTABLE FILE OUTREACHER"
+  ]
+}

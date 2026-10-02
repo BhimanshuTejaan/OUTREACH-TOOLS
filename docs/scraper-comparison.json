@@ -1,0 +1,54 @@
+[
+  {
+    "file": "analytics.py",
+    "same": true
+  },
+  {
+    "file": "browser_client.py",
+    "same": false
+  },
+  {
+    "file": "browser_parser.py",
+    "same": true
+  },
+  {
+    "file": "client.py",
+    "same": true
+  },
+  {
+    "file": "config.py",
+    "same": true
+  },
+  {
+    "file": "engine.py",
+    "same": true
+  },
+  {
+    "file": "export.py",
+    "same": true
+  },
+  {
+    "file": "media_enrichment.py",
+    "same": true
+  },
+  {
+    "file": "models.py",
+    "same": true
+  },
+  {
+    "file": "parser.py",
+    "same": true
+  },
+  {
+    "file": "text_tags.py",
+    "same": true
+  },
+  {
+    "file": "username.py",
+    "same": true
+  },
+  {
+    "file": "__init__.py",
+    "same": true
+  }
+]

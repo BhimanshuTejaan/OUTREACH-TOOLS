@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "production_identity_unchanged": true,
+  "checks": [
+    "Window connects with isolated identity and canonical resources",
+    "Close handler hides window without stopping workers/tray",
+    "Tray Open handler restores window",
+    "Generate code persists only the disposable local test identity",
+    "Explicit Quit stops client and tray"
+  ]
+}

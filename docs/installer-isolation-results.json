@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "outside_directory": "C:\\TEMP\\OutreachMachine-Consolidation-c6a5fa88",
+  "separate_computer": false,
+  "clean_windows_vm": false,
+  "workspace_references_observed": 0,
+  "application_processes_observed": [
+    "OutreachMachine.exe",
+    "chrome.exe",
+    "conhost.exe",
+    "node.exe",
+    "whisper-cli.exe",
+    "yt-dlp.exe"
+  ],
+  "checks": [
+    {
+      "test": "Installed externally; new isolated access code; connected; no terminal",
+      "passed": true
+    },
+    {
+      "test": "Standalone transcription",
+      "seconds": 23.5,
+      "characters": 438,
+      "passed": true
+    },
+    {
+      "test": "Instagram scan",
+      "seconds": 18.09,
+      "items": 9,
+      "passed": true
+    },
+    {
+      "test": "Combined Outreach while hidden/in tray",
+      "seconds": 27.57,
+      "passed": true
+    },
+    {
+      "test": "Code rotation rejects old code; restart retains isolated identity and new code",
+      "passed": true
+    },
+    {
+      "test": "Uninstall stops service and removes runtime",
+      "passed": true
+    }
+  ]
+}

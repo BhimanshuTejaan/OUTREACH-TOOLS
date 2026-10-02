@@ -1,0 +1,26 @@
+REQUIRED BEFORE THIS CANDIDATE IS APPROVED
+
+Use a Windows 11 x64 computer or VM with at least 8 GB memory that does not
+have Python, FFmpeg, the project files, or the developer's model/browser cache.
+The current development-computer tests do not satisfy this requirement.
+
+1. Install OutreachMachine-Setup.exe. Confirm a desktop shortcut is created.
+2. Launch from that shortcut. Confirm no terminal window opens.
+3. Wait for Ready/Connected and copy the unique laptop code.
+4. Open the existing website. Test standalone local transcription.
+5. Test Instagram Scraper with a public profile containing recent posts.
+6. Test Outreach Machine; confirm transcript, account and target media data.
+7. Close the app window. Confirm its tray icon remains and a new job completes.
+8. Reopen from the tray. Generate a new code. Verify old code fails immediately.
+9. Disconnect/reconnect internet. Confirm automatic connection recovery.
+10. Quit from tray. Confirm app and its media/browser children have stopped.
+11. Relaunch. Confirm the device identity and current code persist.
+12. Enable Start with Windows, verify normal login launch, then disable it.
+13. Install on a second computer if available. Confirm a different code and
+    simultaneous jobs route to their own computers without crossover.
+14. Uninstall while the app runs. Confirm app/children stop and shortcut and
+    optional startup entry are removed. Model/code cache is intentionally kept.
+
+Record Windows version, memory, installation errors, job results and date.
+Also complete the exact third-party source/redistribution audit described in
+_internal/resources/licenses/THIRD-PARTY-NOTICES.txt before sharing publicly.
