@@ -1,0 +1,1 @@
+CREATE INDEX IF NOT EXISTS `local_jobs_status_created_idx` ON `local_jobs` (`status`,`created_at`);

@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS devices (id TEXT PRIMARY KEY NOT NULL, token_hash TEXT NOT NULL, code_hash TEXT UNIQUE NOT NULL, app_version TEXT NOT NULL, last_seen INTEGER NOT NULL, ready INTEGER NOT NULL DEFAULT 0, created_at INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS device_registration_limits (bucket TEXT PRIMARY KEY NOT NULL, count INTEGER NOT NULL, expires_at INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS laptop_access_code (id INTEGER PRIMARY KEY CHECK (id = 1), code_hash TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS local_jobs (id TEXT PRIMARY KEY NOT NULL, reel_url TEXT NOT NULL, status TEXT NOT NULL, transcript TEXT, error TEXT, created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL, device_id TEXT);
+CREATE INDEX IF NOT EXISTS local_jobs_status_created_idx ON local_jobs (status, created_at);
+CREATE INDEX IF NOT EXISTS local_jobs_device_status_idx ON local_jobs (device_id, status, created_at);
+CREATE TABLE IF NOT EXISTS scan_jobs (id TEXT PRIMARY KEY NOT NULL, kind TEXT NOT NULL, input_value TEXT NOT NULL, status TEXT NOT NULL, result_json TEXT, error TEXT, created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL, device_id TEXT);
+CREATE INDEX IF NOT EXISTS scan_jobs_status_created_idx ON scan_jobs (status, created_at);
+CREATE INDEX IF NOT EXISTS scan_jobs_device_status_idx ON scan_jobs (device_id, status, created_at);
+CREATE TABLE IF NOT EXISTS outreach_jobs (id TEXT PRIMARY KEY NOT NULL, media_url TEXT NOT NULL, mode TEXT NOT NULL, transcript_job TEXT, scan_job TEXT, transcript_error TEXT, scan_error TEXT, result_json TEXT, created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL);
