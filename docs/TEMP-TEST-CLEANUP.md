@@ -9,4 +9,4 @@ The master workspace cleanup completed. Automatic approval review rejected remov
 
 They contain copies of installers, disposable encrypted test identities/model caches and the failed first test installation. Successful test results/evidence are saved in master docs. No process was running from either directory when removal was attempted. They are not required by the product or rebuild.
 
-User confirmation was requested for these exact generated directories. This document will be updated if deletion is subsequently authorized and permitted. Their 3,609,058,960 bytes are outside the master size figures.
+The user explicitly authorized deletion of both exact directories. A fresh removal attempt after that authorization was still rejected by automatic approval review with only "blocked by policy". Neither directory was deleted. They can be deleted manually in File Explorer; their 3,609,058,960 bytes are outside the master size figures. No alternative deletion method was used to bypass the rejection.

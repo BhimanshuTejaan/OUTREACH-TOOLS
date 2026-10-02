@@ -50,3 +50,5 @@ Original folders are retained. Legacy startup shortcuts still reference the stan
 ## After verified cleanup
 
 The 10 website compatibility tests and 16 scraper tests were rerun and all passed. All 363 canonical runtime resource files were hashed; large canonical resource hashes match the pre-consolidation inventory. The latest installer matched the externally tested installer before unpacked build/dist were removed. No source, canonical runtime resource, environment or user identity was removed.
+
+The subsequent validation-document commit `7df9f17` also reached Vercel Ready. Two external temporary installer-test directories remain: automatic approval review rejected their removal even after explicit user authorization. See TEMP-TEST-CLEANUP.md; their size is excluded from the master workspace totals.
