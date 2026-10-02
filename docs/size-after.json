@@ -1,0 +1,17 @@
+{
+  "before_bytes": 6115735900,
+  "after_bytes": 2956732686,
+  "net_saved_bytes": 3159003214,
+  "top_level": {
+    ".git": 380711,
+    "(root files)": 6454,
+    "apps": 2040377011,
+    "archive": 77672455,
+    "core": 291029,
+    "docs": 17003812,
+    "infrastructure": 1420,
+    "releases": 820970572,
+    "tools": 29222
+  },
+  "release_bytes": 820960376
+}

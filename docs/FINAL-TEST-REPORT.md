@@ -25,4 +25,28 @@
 
 The separate-folder test is on the same machine/account. No clean Windows VM or different computer was available. The installed app uses ordinary Windows user data by design; that is not a development-folder dependency.
 
-Production/GitHub/Vercel post-migration results will be appended after the authorized normal push and deployment complete. Original folders are retained. No Mac development was performed.
+## Completed after production migration
+
+| Check | Result | Evidence |
+|---|---|---|
+| Canonical root Git/history | PASS | Master .git; safety tag pushed; existing main history retained |
+| Normal GitHub push | PASS | fc1c165 → 6d3c5a1, no force push |
+| Vercel automatic production deployment | PASS | Deployment DxitGbh4EPMRGHU6V38KDmZnfu2d, Ready, commit 6d3c5a1 |
+| Vercel Root Directory | PASS | apps/website saved and verified after reload |
+| Turso/existing device and code state | PASS | Read-only baseline fingerprints unchanged; no credentials/database settings changed |
+| Latest installer on production | PASS | Installer SHA256 matched the separately installed test copy before cleanup |
+| Production access-code/device connection | PASS | Disposable test identity; existing user identities untouched |
+| Production local transcription | PASS | 438 characters, 22.56 seconds |
+| Production Instagram scraper | PASS | perfectmediax, 9 available posts, 16.51 seconds |
+| Production Outreach | PASS | Full transcript and combined context, 23.59 seconds, while tray/background worker active |
+| Code generation/restart/uninstall | PASS | Disposable code only; restart persists; existing uninstall/startup settings restored |
+| Mobile and desktop website | PASS | All three pages at 375×812 and 1440×900; no overflow; 2 Paste buttons each; Apify hidden |
+| Working APIs and output format retained | PASS | Website UI/API files moved byte-identically; existing compatibility and real production tests |
+
+The real production test returned JSON through the same website APIs. The responsive browser check verified pages/layout/controls; it did not submit another redundant processing job. No speed improvement is claimed in this consolidation task.
+
+Original folders are retained. Legacy startup shortcuts still reference the standalone transcriber/scanner originals; see EXTERNAL-REFERENCES.md before deleting those. No Mac development was performed.
+
+## After verified cleanup
+
+The 10 website compatibility tests and 16 scraper tests were rerun and all passed. All 363 canonical runtime resource files were hashed; large canonical resource hashes match the pre-consolidation inventory. The latest installer matched the externally tested installer before unpacked build/dist were removed. No source, canonical runtime resource, environment or user identity was removed.

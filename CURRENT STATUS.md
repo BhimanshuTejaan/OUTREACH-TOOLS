@@ -2,7 +2,7 @@
 
 PRODUCT: Outreach Machine
 
-WEBSITE: Existing production website preserved. Source moved to `apps/website`; Next.js/Vercel, GitHub `BhimanshuTejaan/OUTREACH-TOOLS`, branch main. Local install/build/lint/typecheck and 10 compatibility tests PASS. Production root migration/deployment verification is being finalized; consult docs/FINAL-TEST-REPORT.md for the completed result.
+WEBSITE: Production. Source `apps/website`; Next.js/Vercel, GitHub `BhimanshuTejaan/OUTREACH-TOOLS`, branch main. Vercel Root Directory `apps/website` saved and deployed. Normal GitHub push and GitHub-triggered production deployment PASS; deployment commit `6d3c5a1`, Ready. Local install/build/lint/typecheck and 10 compatibility tests PASS. Mobile/desktop checks PASS. See docs/FINAL-TEST-REPORT.md.
 
 DATABASE: Existing Turso database retained. Read-only check PASS; all pre-existing device identity/access-code fingerprints unchanged. No reset/recreation.
 

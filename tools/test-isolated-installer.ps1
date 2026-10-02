@@ -1,8 +1,9 @@
-param([string]$Site = 'https://outreach-tools-blue.vercel.app')
+param([string]$Site = 'https://outreach-tools-blue.vercel.app', [string]$TestDirectory = '')
 $ErrorActionPreference = 'Stop'
 $master = [IO.Path]::GetFullPath((Split-Path -Parent $PSScriptRoot))
-$outside = Join-Path $env:TEMP ('OutreachMachine-Consolidation-' + [guid]::NewGuid().ToString('N').Substring(0,8))
-New-Item -ItemType Directory -Path $outside | Out-Null
+$outside = if($TestDirectory){[IO.Path]::GetFullPath($TestDirectory)}else{Join-Path $env:TEMP ('OutreachMachine-Consolidation-' + [guid]::NewGuid().ToString('N').Substring(0,8))}
+if(-not $outside.StartsWith(([IO.Path]::GetFullPath($env:TEMP).TrimEnd('\')+'\OutreachMachine-Consolidation-'),[StringComparison]::OrdinalIgnoreCase)){throw 'Test installation must stay in its temporary test directory'}
+New-Item -ItemType Directory -Path $outside -Force | Out-Null
 Copy-Item -LiteralPath "$master\releases\windows\0.1.0-rc1\OutreachMachine-Setup.exe" -Destination $outside
 Copy-Item -LiteralPath "$master\apps\windows\tests\outside_installer_test.py" -Destination $outside
 # The test installer uses the product's existing AppId. Preserve its uninstall

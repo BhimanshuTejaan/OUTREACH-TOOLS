@@ -1,0 +1,45 @@
+{
+  "mobile": [
+    {
+      "route": "https://outreach-tools-blue.vercel.app/outreach-machine",
+      "pasteButtons": 2,
+      "scrollWidth": 360,
+      "width": 375,
+      "apifyVisible": false
+    },
+    {
+      "route": "https://outreach-tools-blue.vercel.app/instagram-scraper",
+      "pasteButtons": 2,
+      "scrollWidth": 360,
+      "width": 375,
+      "apifyVisible": false
+    },
+    {
+      "route": "https://outreach-tools-blue.vercel.app/",
+      "pasteButtons": 2,
+      "scrollWidth": 360,
+      "width": 375,
+      "apifyVisible": false
+    }
+  ],
+  "desktop": [
+    {
+      "route": "https://outreach-tools-blue.vercel.app/",
+      "pasteButtons": 2,
+      "scrollWidth": 1425,
+      "width": 1440
+    },
+    {
+      "route": "https://outreach-tools-blue.vercel.app/instagram-scraper",
+      "pasteButtons": 2,
+      "scrollWidth": 1425,
+      "width": 1440
+    },
+    {
+      "route": "https://outreach-tools-blue.vercel.app/outreach-machine",
+      "pasteButtons": 2,
+      "scrollWidth": 1425,
+      "width": 1440
+    }
+  ]
+}

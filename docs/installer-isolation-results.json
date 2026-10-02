@@ -19,19 +19,19 @@
     },
     {
       "test": "Standalone transcription",
-      "seconds": 23.5,
+      "seconds": 22.56,
       "characters": 438,
       "passed": true
     },
     {
       "test": "Instagram scan",
-      "seconds": 18.09,
+      "seconds": 16.51,
       "items": 9,
       "passed": true
     },
     {
       "test": "Combined Outreach while hidden/in tray",
-      "seconds": 27.57,
+      "seconds": 23.59,
       "passed": true
     },
     {

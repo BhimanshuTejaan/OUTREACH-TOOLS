@@ -1,0 +1,47 @@
+[
+  {
+    "Reason": "Inactive reproducible Sites dependencies; source/lock/history kept",
+    "Path": "archive/_to-delete/old-sites-node_modules",
+    "Bytes": 811951302.0
+  },
+  {
+    "Reason": "Superseded generated scanner intermediate; source/spec/tests kept",
+    "Path": "archive/_to-delete/standalone-scanner-build",
+    "Bytes": 204105247.0
+  },
+  {
+    "Reason": "Superseded standalone executables; integrated installer tested",
+    "Path": "archive/_to-delete/standalone-scanner-dist",
+    "Bytes": 185991390.0
+  },
+  {
+    "Reason": "Exact SHA256 match to canonical model; tests passed",
+    "Path": "archive/_to-delete/duplicate-standalone-model.bin",
+    "Bytes": 487614201
+  },
+  {
+    "Reason": "Old generated intermediate; new installer rebuilt twice",
+    "Path": "archive/_to-delete/old-windows-build",
+    "Bytes": 22561768.0
+  },
+  {
+    "Reason": "Old packaged duplicate resources; rebuilt installer tested externally",
+    "Path": "archive/_to-delete/old-windows-dist",
+    "Bytes": 1470804344.0
+  },
+  {
+    "Reason": "New reproducible intermediate; build/test evidence retained",
+    "Path": "apps/windows/build",
+    "Bytes": 22612230.0
+  },
+  {
+    "Reason": "New reproducible unpacked app; matching final installer tested externally",
+    "Path": "apps/windows/dist",
+    "Bytes": 1473263943.0
+  },
+  {
+    "Reason": "Exact installer copy still preserved in original folder; new installer tested",
+    "Path": "archive/_review/pre-consolidation/OutreachMachine-Setup.exe",
+    "Bytes": 820214150
+  }
+]
